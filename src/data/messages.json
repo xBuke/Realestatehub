@@ -1,0 +1,359 @@
+[
+  {
+    "id": "msg_001",
+    "leadId": "lead_001",
+    "channel": {
+      "type": "whatsapp",
+      "platform": "WhatsApp",
+      "identifier": "0912345678"
+    },
+    "content": "Pozdrav! Vidjela sam vašu ponudu za stan u Zagrebu. Možete li mi poslati više informacija?",
+    "direction": "inbound",
+    "timestamp": "2024-01-15T10:35:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "WhatsApp Business",
+      "messageId": "wa_msg_001"
+    }
+  },
+  {
+    "id": "msg_002",
+    "leadId": "lead_001",
+    "channel": {
+      "type": "whatsapp",
+      "platform": "WhatsApp",
+      "identifier": "0912345678"
+    },
+    "content": "Naravno! Poslat ću vam detaljne informacije o stanu. Ima 2 spavaće sobe, 1 kupaonicu i balkon.",
+    "direction": "outbound",
+    "timestamp": "2024-01-15T10:40:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "WhatsApp Business",
+      "messageId": "wa_msg_002"
+    }
+  },
+  {
+    "id": "msg_003",
+    "leadId": "lead_002",
+    "channel": {
+      "type": "facebook",
+      "platform": "Facebook Messenger",
+      "identifier": "marko.kovac"
+    },
+    "content": "Interesira me kuća u Splitu. Kolika je površina?",
+    "direction": "inbound",
+    "timestamp": "2024-01-14T14:25:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Facebook",
+      "messageId": "fb_msg_001"
+    }
+  },
+  {
+    "id": "msg_004",
+    "leadId": "lead_002",
+    "channel": {
+      "type": "facebook",
+      "platform": "Facebook Messenger",
+      "identifier": "marko.kovac"
+    },
+    "content": "Kuća ima 120m², 3 spavaće sobe, 2 kupaonice i veliki vrt. Cijena je 350.000€.",
+    "direction": "outbound",
+    "timestamp": "2024-01-14T14:30:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Facebook",
+      "messageId": "fb_msg_002"
+    }
+  },
+  {
+    "id": "msg_005",
+    "leadId": "lead_003",
+    "channel": {
+      "type": "instagram",
+      "platform": "Instagram Direct",
+      "identifier": "petra.novak"
+    },
+    "content": "Hej! Vidjela sam vaš post o stanu. Je li još uvijek dostupan?",
+    "direction": "inbound",
+    "timestamp": "2024-01-13T16:50:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Instagram",
+      "messageId": "ig_msg_001"
+    }
+  },
+  {
+    "id": "msg_006",
+    "leadId": "lead_003",
+    "channel": {
+      "type": "instagram",
+      "platform": "Instagram Direct",
+      "identifier": "petra.novak"
+    },
+    "content": "Da, stan je još uvijek dostupan! Možemo li se dogovoriti za razgled?",
+    "direction": "outbound",
+    "timestamp": "2024-01-13T17:00:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Instagram",
+      "messageId": "ig_msg_002"
+    }
+  },
+  {
+    "id": "msg_007",
+    "leadId": "lead_004",
+    "channel": {
+      "type": "sms",
+      "platform": "SMS",
+      "identifier": "0915678901"
+    },
+    "content": "Pozdrav! Interesira me poslovni prostor u Osijeku. Možete li me nazvati?",
+    "direction": "inbound",
+    "timestamp": "2024-01-12T08:20:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "SMS",
+      "messageId": "sms_001"
+    }
+  },
+  {
+    "id": "msg_008",
+    "leadId": "lead_004",
+    "channel": {
+      "type": "sms",
+      "platform": "SMS",
+      "identifier": "0915678901"
+    },
+    "content": "Nazvat ću vas danas u 14:00. Hvala na interesu!",
+    "direction": "outbound",
+    "timestamp": "2024-01-12T08:25:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "SMS",
+      "messageId": "sms_002"
+    }
+  },
+  {
+    "id": "msg_009",
+    "leadId": "lead_005",
+    "channel": {
+      "type": "webchat",
+      "platform": "Website Chat",
+      "identifier": "webchat_001"
+    },
+    "content": "Pozdrav! Tražim stan s pogledom na more u Zadru. Imate li nešto?",
+    "direction": "inbound",
+    "timestamp": "2024-01-11T12:35:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Website",
+      "messageId": "web_msg_001"
+    }
+  },
+  {
+    "id": "msg_010",
+    "leadId": "lead_005",
+    "channel": {
+      "type": "webchat",
+      "platform": "Website Chat",
+      "identifier": "webchat_001"
+    },
+    "content": "Imamo nekoliko stanova s pogledom na more. Pošaljemo vam ponude!",
+    "direction": "outbound",
+    "timestamp": "2024-01-11T12:40:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Website",
+      "messageId": "web_msg_002"
+    }
+  },
+  {
+    "id": "msg_011",
+    "leadId": "lead_006",
+    "channel": {
+      "type": "whatsapp",
+      "platform": "WhatsApp",
+      "identifier": "0957890123"
+    },
+    "content": "Hvala na pomoći! Kuća je savršena za našu obitelj.",
+    "direction": "inbound",
+    "timestamp": "2024-01-14T16:35:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "WhatsApp Business",
+      "messageId": "wa_msg_003"
+    }
+  },
+  {
+    "id": "msg_012",
+    "leadId": "lead_007",
+    "channel": {
+      "type": "facebook",
+      "platform": "Facebook Messenger",
+      "identifier": "jelena.kralj"
+    },
+    "content": "Interesira me stan s parkingom. Kolika je mjesečna naknada?",
+    "direction": "inbound",
+    "timestamp": "2024-01-15T11:50:00+01:00",
+    "read": false,
+    "metadata": {
+      "platform": "Facebook",
+      "messageId": "fb_msg_003"
+    }
+  },
+  {
+    "id": "msg_013",
+    "leadId": "lead_008",
+    "channel": {
+      "type": "instagram",
+      "platform": "Instagram Direct",
+      "identifier": "ante.peric"
+    },
+    "content": "Tražim zemljište za gradnju kuće. Imate li nešto u Splitu?",
+    "direction": "inbound",
+    "timestamp": "2024-01-14T15:35:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Instagram",
+      "messageId": "ig_msg_003"
+    }
+  },
+  {
+    "id": "msg_014",
+    "leadId": "lead_009",
+    "channel": {
+      "type": "whatsapp",
+      "platform": "WhatsApp",
+      "identifier": "0950123456"
+    },
+    "content": "Pozdrav! Vidjela sam vašu reklamu. Tražim prvi stan u Rijeci.",
+    "direction": "inbound",
+    "timestamp": "2024-01-13T13:25:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "WhatsApp Business",
+      "messageId": "wa_msg_004"
+    }
+  },
+  {
+    "id": "msg_015",
+    "leadId": "lead_010",
+    "channel": {
+      "type": "sms",
+      "platform": "SMS",
+      "identifier": "0911234567"
+    },
+    "content": "Možete li mi poslati informacije o školama u blizini kuće?",
+    "direction": "inbound",
+    "timestamp": "2024-01-15T12:35:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "SMS",
+      "messageId": "sms_003"
+    }
+  },
+  {
+    "id": "msg_016",
+    "leadId": "lead_011",
+    "channel": {
+      "type": "webchat",
+      "platform": "Website Chat",
+      "identifier": "webchat_002"
+    },
+    "content": "Interesira me stan u povijesnom centru Zadra. Kada možemo razgledati?",
+    "direction": "inbound",
+    "timestamp": "2024-01-11T14:20:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Website",
+      "messageId": "web_msg_003"
+    }
+  },
+  {
+    "id": "msg_017",
+    "leadId": "lead_012",
+    "channel": {
+      "type": "whatsapp",
+      "platform": "WhatsApp",
+      "identifier": "0953456789"
+    },
+    "content": "Odlučio sam za najam umjesto kupnje. Hvala na pomoći!",
+    "direction": "inbound",
+    "timestamp": "2024-01-13T16:50:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "WhatsApp Business",
+      "messageId": "wa_msg_005"
+    }
+  },
+  {
+    "id": "msg_018",
+    "leadId": "lead_013",
+    "channel": {
+      "type": "facebook",
+      "platform": "Facebook Messenger",
+      "identifier": "mirjana.tadic"
+    },
+    "content": "Tražim luksuzni stan s terasom. Imate li nešto u centru Zagreba?",
+    "direction": "inbound",
+    "timestamp": "2024-01-15T08:25:00+01:00",
+    "read": false,
+    "metadata": {
+      "platform": "Facebook",
+      "messageId": "fb_msg_004"
+    }
+  },
+  {
+    "id": "msg_019",
+    "leadId": "lead_014",
+    "channel": {
+      "type": "instagram",
+      "platform": "Instagram Direct",
+      "identifier": "zoran.petric"
+    },
+    "content": "Villa blizu mora u Splitu - točno ono što tražim!",
+    "direction": "inbound",
+    "timestamp": "2024-01-14T16:15:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "Instagram",
+      "messageId": "ig_msg_004"
+    }
+  },
+  {
+    "id": "msg_020",
+    "leadId": "lead_015",
+    "channel": {
+      "type": "sms",
+      "platform": "SMS",
+      "identifier": "0956789012"
+    },
+    "content": "Student sam, tražim jeftin stan u Rijeci. Možete li pomoći?",
+    "direction": "inbound",
+    "timestamp": "2024-01-13T09:35:00+01:00",
+    "read": true,
+    "metadata": {
+      "platform": "SMS",
+      "messageId": "sms_004"
+    }
+  },
+  {
+    "id": "msg_1759425859059_ixrdf",
+    "leadId": "lead_001",
+    "channel": {
+      "type": "whatsapp",
+      "platform": "WhatsApp",
+      "identifier": "0912345678"
+    },
+    "content": "Test message for API testing",
+    "direction": "inbound",
+    "timestamp": "2025-10-02T17:24:19.059Z",
+    "read": false,
+    "metadata": {
+      "messageId": "test_msg_001",
+      "platform": "WhatsApp Business"
+    }
+  }
+]

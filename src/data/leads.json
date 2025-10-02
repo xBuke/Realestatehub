@@ -1,0 +1,495 @@
+[
+  {
+    "id": "lead_001",
+    "name": "Ana Marić",
+    "email": "ana.maric@gmail.com",
+    "phone": "0912345678",
+    "city": "Zagreb",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 150000,
+      "max": 200000
+    },
+    "status": "new",
+    "source": "website",
+    "notes": "Interested in 2-bedroom apartment in city center",
+    "createdAt": "2024-01-15T10:30:00+01:00",
+    "updatedAt": "2024-01-15T10:30:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "high"
+  },
+  {
+    "id": "lead_002",
+    "name": "Marko Kovač",
+    "email": "marko.kovac@yahoo.com",
+    "phone": "0923456789",
+    "city": "Split",
+    "propertyType": "house",
+    "budget": {
+      "min": 300000,
+      "max": 400000
+    },
+    "status": "contacted",
+    "source": "facebook",
+    "notes": "Looking for family house with garden",
+    "createdAt": "2024-01-14T14:20:00+01:00",
+    "updatedAt": "2024-01-15T09:15:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_003",
+    "name": "Petra Novak",
+    "email": "petra.novak@outlook.com",
+    "phone": "0954567890",
+    "city": "Rijeka",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 80000,
+      "max": 120000
+    },
+    "status": "qualified",
+    "source": "instagram",
+    "notes": "First-time buyer, needs guidance",
+    "createdAt": "2024-01-13T16:45:00+01:00",
+    "updatedAt": "2024-01-14T11:30:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "high"
+  },
+  {
+    "id": "lead_004",
+    "name": "Ivan Horvat",
+    "email": "ivan.horvat@gmail.com",
+    "phone": "0915678901",
+    "city": "Osijek",
+    "propertyType": "commercial",
+    "budget": {
+      "min": 500000,
+      "max": 800000
+    },
+    "status": "viewing",
+    "source": "referral",
+    "notes": "Business owner looking for office space",
+    "createdAt": "2024-01-12T08:15:00+01:00",
+    "updatedAt": "2024-01-15T13:20:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "high"
+  },
+  {
+    "id": "lead_005",
+    "name": "Marija Babić",
+    "email": "marija.babic@hotmail.com",
+    "phone": "0926789012",
+    "city": "Zadar",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 100000,
+      "max": 150000
+    },
+    "status": "negotiating",
+    "source": "website",
+    "notes": "Interested in sea view apartment",
+    "createdAt": "2024-01-11T12:30:00+01:00",
+    "updatedAt": "2024-01-15T15:45:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "high"
+  },
+  {
+    "id": "lead_006",
+    "name": "Tomislav Jurić",
+    "email": "tomislav.juric@gmail.com",
+    "phone": "0957890123",
+    "city": "Varaždin",
+    "propertyType": "house",
+    "budget": {
+      "min": 200000,
+      "max": 300000
+    },
+    "status": "closed",
+    "source": "walk-in",
+    "notes": "Successfully purchased property",
+    "createdAt": "2024-01-10T09:00:00+01:00",
+    "updatedAt": "2024-01-14T16:30:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "low"
+  },
+  {
+    "id": "lead_007",
+    "name": "Jelena Kralj",
+    "email": "jelena.kralj@yahoo.com",
+    "phone": "0918901234",
+    "city": "Zagreb",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 120000,
+      "max": 180000
+    },
+    "status": "new",
+    "source": "advertisement",
+    "notes": "Looking for modern apartment with parking",
+    "createdAt": "2024-01-15T11:45:00+01:00",
+    "updatedAt": "2024-01-15T11:45:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_008",
+    "name": "Ante Perić",
+    "email": "ante.peric@gmail.com",
+    "phone": "0929012345",
+    "city": "Split",
+    "propertyType": "land",
+    "budget": {
+      "min": 50000,
+      "max": 100000
+    },
+    "status": "contacted",
+    "source": "facebook",
+    "notes": "Interested in building plot",
+    "createdAt": "2024-01-14T15:30:00+01:00",
+    "updatedAt": "2024-01-15T10:20:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_009",
+    "name": "Sanja Vuković",
+    "email": "sanja.vukovic@outlook.com",
+    "phone": "0950123456",
+    "city": "Rijeka",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 90000,
+      "max": 130000
+    },
+    "status": "qualified",
+    "source": "instagram",
+    "notes": "Young professional, first property",
+    "createdAt": "2024-01-13T13:20:00+01:00",
+    "updatedAt": "2024-01-14T14:10:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "high"
+  },
+  {
+    "id": "lead_010",
+    "name": "Darko Milić",
+    "email": "darko.milic@gmail.com",
+    "phone": "0911234567",
+    "city": "Osijek",
+    "propertyType": "house",
+    "budget": {
+      "min": 250000,
+      "max": 350000
+    },
+    "status": "viewing",
+    "source": "referral",
+    "notes": "Family with children, needs good schools nearby",
+    "createdAt": "2024-01-12T10:45:00+01:00",
+    "updatedAt": "2024-01-15T12:30:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "high"
+  },
+  {
+    "id": "lead_011",
+    "name": "Ivana Stanić",
+    "email": "ivana.stanic@hotmail.com",
+    "phone": "0922345678",
+    "city": "Zadar",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 110000,
+      "max": 160000
+    },
+    "status": "negotiating",
+    "source": "website",
+    "notes": "Interested in historical center apartment",
+    "createdAt": "2024-01-11T14:15:00+01:00",
+    "updatedAt": "2024-01-15T09:30:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "high"
+  },
+  {
+    "id": "lead_012",
+    "name": "Branko Lovrić",
+    "email": "branko.lovric@yahoo.com",
+    "phone": "0953456789",
+    "city": "Varaždin",
+    "propertyType": "commercial",
+    "budget": {
+      "min": 300000,
+      "max": 500000
+    },
+    "status": "lost",
+    "source": "walk-in",
+    "notes": "Decided to rent instead of buy",
+    "createdAt": "2024-01-10T11:30:00+01:00",
+    "updatedAt": "2024-01-13T16:45:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "low"
+  },
+  {
+    "id": "lead_013",
+    "name": "Mirjana Tadić",
+    "email": "mirjana.tadic@gmail.com",
+    "phone": "0914567890",
+    "city": "Zagreb",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 180000,
+      "max": 220000
+    },
+    "status": "new",
+    "source": "advertisement",
+    "notes": "Looking for luxury apartment with amenities",
+    "createdAt": "2024-01-15T08:20:00+01:00",
+    "updatedAt": "2024-01-15T08:20:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_014",
+    "name": "Zoran Petrić",
+    "email": "zoran.petric@outlook.com",
+    "phone": "0925678901",
+    "city": "Split",
+    "propertyType": "house",
+    "budget": {
+      "min": 400000,
+      "max": 600000
+    },
+    "status": "contacted",
+    "source": "facebook",
+    "notes": "Looking for villa near the sea",
+    "createdAt": "2024-01-14T16:10:00+01:00",
+    "updatedAt": "2024-01-15T11:15:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "high"
+  },
+  {
+    "id": "lead_015",
+    "name": "Vesna Matić",
+    "email": "vesna.matic@gmail.com",
+    "phone": "0956789012",
+    "city": "Rijeka",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 70000,
+      "max": 110000
+    },
+    "status": "qualified",
+    "source": "instagram",
+    "notes": "Student looking for affordable apartment",
+    "createdAt": "2024-01-13T09:30:00+01:00",
+    "updatedAt": "2024-01-14T13:45:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_016",
+    "name": "Slavko Radić",
+    "email": "slavko.radic@yahoo.com",
+    "phone": "0917890123",
+    "city": "Osijek",
+    "propertyType": "land",
+    "budget": {
+      "min": 30000,
+      "max": 80000
+    },
+    "status": "viewing",
+    "source": "referral",
+    "notes": "Agricultural land for farming",
+    "createdAt": "2024-01-12T12:00:00+01:00",
+    "updatedAt": "2024-01-15T14:20:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_017",
+    "name": "Dubravka Jovanović",
+    "email": "dubravka.jovanovic@hotmail.com",
+    "phone": "0928901234",
+    "city": "Zadar",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 130000,
+      "max": 170000
+    },
+    "status": "negotiating",
+    "source": "website",
+    "notes": "Retiree looking for quiet neighborhood",
+    "createdAt": "2024-01-11T15:45:00+01:00",
+    "updatedAt": "2024-01-15T08:30:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "high"
+  },
+  {
+    "id": "lead_018",
+    "name": "Nikola Popović",
+    "email": "nikola.popovic@gmail.com",
+    "phone": "0959012345",
+    "city": "Varaždin",
+    "propertyType": "house",
+    "budget": {
+      "min": 180000,
+      "max": 280000
+    },
+    "status": "closed",
+    "source": "walk-in",
+    "notes": "Successfully closed deal",
+    "createdAt": "2024-01-10T13:15:00+01:00",
+    "updatedAt": "2024-01-12T10:30:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "low"
+  },
+  {
+    "id": "lead_019",
+    "name": "Katarina Đurić",
+    "email": "katarina.djuric@outlook.com",
+    "phone": "0910123456",
+    "city": "Zagreb",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 160000,
+      "max": 200000
+    },
+    "status": "new",
+    "source": "advertisement",
+    "notes": "Looking for apartment near university",
+    "createdAt": "2024-01-15T13:30:00+01:00",
+    "updatedAt": "2024-01-15T13:30:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_020",
+    "name": "Goran Nikolić",
+    "email": "goran.nikolic@yahoo.com",
+    "phone": "0921234567",
+    "city": "Split",
+    "propertyType": "commercial",
+    "budget": {
+      "min": 600000,
+      "max": 1000000
+    },
+    "status": "contacted",
+    "source": "facebook",
+    "notes": "Restaurant owner looking for new location",
+    "createdAt": "2024-01-14T17:20:00+01:00",
+    "updatedAt": "2024-01-15T12:45:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "high"
+  },
+  {
+    "id": "lead_021",
+    "name": "Milica Stojanović",
+    "email": "milica.stojanovic@gmail.com",
+    "phone": "0952345678",
+    "city": "Rijeka",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 85000,
+      "max": 125000
+    },
+    "status": "qualified",
+    "source": "instagram",
+    "notes": "Young couple, first home together",
+    "createdAt": "2024-01-13T11:45:00+01:00",
+    "updatedAt": "2024-01-14T15:30:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "high"
+  },
+  {
+    "id": "lead_022",
+    "name": "Dejan Marković",
+    "email": "dejan.markovic@hotmail.com",
+    "phone": "0913456789",
+    "city": "Osijek",
+    "propertyType": "house",
+    "budget": {
+      "min": 220000,
+      "max": 320000
+    },
+    "status": "viewing",
+    "source": "referral",
+    "notes": "Family relocating from Zagreb",
+    "createdAt": "2024-01-12T14:30:00+01:00",
+    "updatedAt": "2024-01-15T16:15:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "high"
+  },
+  {
+    "id": "lead_023",
+    "name": "Jasmina Petrović",
+    "email": "jasmina.petrovic@yahoo.com",
+    "phone": "0924567890",
+    "city": "Zadar",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 95000,
+      "max": 140000
+    },
+    "status": "negotiating",
+    "source": "website",
+    "notes": "Interested in renovated historical building",
+    "createdAt": "2024-01-11T10:20:00+01:00",
+    "updatedAt": "2024-01-15T07:45:00+01:00",
+    "assignedTo": "agent_003",
+    "priority": "medium"
+  },
+  {
+    "id": "lead_024",
+    "name": "Stefan Vuković",
+    "email": "stefan.vukovic@gmail.com",
+    "phone": "0955678901",
+    "city": "Varaždin",
+    "propertyType": "land",
+    "budget": {
+      "min": 40000,
+      "max": 70000
+    },
+    "status": "lost",
+    "source": "walk-in",
+    "notes": "Found property through another agency",
+    "createdAt": "2024-01-10T15:45:00+01:00",
+    "updatedAt": "2024-01-14T09:20:00+01:00",
+    "assignedTo": "agent_001",
+    "priority": "low"
+  },
+  {
+    "id": "lead_025",
+    "name": "Tamara Stanić",
+    "email": "tamara.stanic@outlook.com",
+    "phone": "0916789012",
+    "city": "Zagreb",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 200000,
+      "max": 250000
+    },
+    "status": "new",
+    "source": "advertisement",
+    "notes": "Looking for penthouse with terrace",
+    "createdAt": "2024-01-15T16:00:00+01:00",
+    "updatedAt": "2024-01-15T16:00:00+01:00",
+    "assignedTo": "agent_002",
+    "priority": "high"
+  },
+  {
+    "id": "lead_1759425848730_1yex4",
+    "name": "Test Lead",
+    "email": "test@example.com",
+    "phone": "0912345678",
+    "city": "Zagreb",
+    "propertyType": "apartment",
+    "budget": {
+      "min": 100000,
+      "max": 150000
+    },
+    "status": "new",
+    "source": "website",
+    "notes": "Test lead for API testing",
+    "createdAt": "2025-10-02T17:24:08.730Z",
+    "updatedAt": "2025-10-02T17:24:08.730Z",
+    "priority": "medium"
+  }
+]

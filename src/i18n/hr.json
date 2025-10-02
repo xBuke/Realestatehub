@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "dashboard": "Nadzorna ploča",
+    "inbox": "Inbox",
+    "leads": "Potencijalni kupci",
+    "booking": "Rezervacije",
+    "notifications": "Obavještenja",
+    "roadmap": "Plan"
+  },
+  "leads": {
+    "title": "Potencijalni kupci",
+    "subtitle": "Pratite i upravljajte svojim potencijalnim kupcima nekretnina",
+    "search_placeholder": "Pretraži potencijalne kupce...",
+    "all_statuses": "Svi statusi",
+    "all_priorities": "Sve prioritete",
+    "all_cities": "Svi gradovi",
+    "all_types": "Svi tipovi",
+    "lead": "Potencijalni kupac",
+    "status": "Status",
+    "priority": "Prioritet",
+    "location": "Lokacija",
+    "property_type": "Tip nekretnine",
+    "budget": "Budžet",
+    "created": "Kreiran",
+    "actions": "Akcije",
+    "no_leads": "Nema pronađenih potencijalnih kupaca",
+    "no_leads_description": "Pokušajte prilagoditi svoje filtere da vidite više potencijalnih kupaca.",
+    "view_lead": "Pogledaj potencijalnog kupca",
+    "qualify_lead": "Kvalificiraj potencijalnog kupca",
+    "book_viewing": "Rezerviraj gledanje",
+    "add_note": "Dodaj bilješku",
+    "close": "Zatvori",
+    "book_viewing_btn": "Rezerviraj gledanje"
+  },
+  "status": {
+    "new": "Novi",
+    "contacted": "Kontaktiran",
+    "qualified": "Kvalificiran",
+    "viewing": "Gledanje",
+    "negotiating": "Pregovaranje",
+    "closed": "Zatvoren",
+    "lost": "Izgubljen"
+  },
+  "priority": {
+    "high": "Visok",
+    "medium": "Srednji",
+    "low": "Nizak"
+  },
+  "property_types": {
+    "apartment": "Stan",
+    "house": "Kuća",
+    "commercial": "Komercijalni",
+    "land": "Zemljište"
+  },
+  "lead_details": {
+    "title": "Detalji potencijalnog kupca",
+    "info": "Informacije",
+    "messages": "Poruke",
+    "bookings": "Rezervacije",
+    "edit_notes": "Uredi bilješke",
+    "save": "Spremi",
+    "cancel": "Odustani",
+    "notes_placeholder": "Dodaj bilješke o ovom potencijalnom kupcu...",
+    "no_messages": "Nema pronađenih poruka",
+    "no_bookings": "Nema pronađenih rezervacija"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "agent": "Agent"
+  },
+  "language": {
+    "en": "English",
+    "hr": "Hrvatski"
+  },
+  "dashboard": {
+    "charts": {
+      "leads_over_time": "Potencijalni kupci kroz vrijeme",
+      "leads_by_status": "Potencijalni kupci po statusu",
+      "revenue_over_time": "Prihod kroz vrijeme",
+      "leads_by_city": "Potencijalni kupci po gradu",
+      "total_leads": "Ukupno potencijalnih kupaca",
+      "qualified_leads": "Kvalificirani potencijalni kupci",
+      "revenue": "Prihod",
+      "lead_count": "Broj potencijalnih kupaca"
+    }
+  },
+  "common": {
+    "loading": "Učitavanje...",
+    "error": "Greška",
+    "success": "Uspjeh",
+    "save": "Spremi",
+    "cancel": "Odustani",
+    "edit": "Uredi",
+    "delete": "Obriši",
+    "close": "Zatvori",
+    "open": "Otvori"
+  }
+}
