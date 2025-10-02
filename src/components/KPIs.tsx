@@ -92,7 +92,7 @@ export default function KPIs({ className = '' }: KPIsProps) {
           .slice(0, 5);
 
         setRecentActivity(recentNotifications);
-      } catch (notifError) {
+      } catch {
         // Fallback to existing notifications if API fails
         const recentNotifications = notifications
           .sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime())

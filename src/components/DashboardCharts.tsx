@@ -1,7 +1,7 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
-import { Lead, Booking, NotificationItem } from '@/types';
+import { useState, useEffect, useCallback } from 'react';
+import { Lead, Booking } from '@/types';
 import { useI18n } from '@/contexts/I18nContext';
 import {
   LineChart,
@@ -43,7 +43,7 @@ export default function DashboardCharts({ className = '' }: DashboardChartsProps
   const [loading, setLoading] = useState(true);
 
   // Fetch and process data for charts
-  const fetchChartData = async () => {
+  const fetchChartData = useCallback(async () => {
     try {
       setLoading(true);
       
@@ -135,11 +135,11 @@ export default function DashboardCharts({ className = '' }: DashboardChartsProps
     } finally {
       setLoading(false);
     }
-  };
+  }, [t]);
 
   useEffect(() => {
     fetchChartData();
-  }, []);
+  }, [fetchChartData]);
 
   if (loading) {
     return (

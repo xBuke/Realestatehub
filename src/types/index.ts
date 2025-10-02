@@ -50,7 +50,7 @@ export interface Booking {
 
 export interface NotificationItem {
   id: string;
-  type: 'new_lead' | 'new_message' | 'booking_created' | 'booking_reminder' | 'lead_status_change' | 'system';
+  type: 'new_lead' | 'new_message' | 'booking_created' | 'booking_reminder' | 'booking_completed' | 'lead_status_change' | 'system';
   title: string;
   message: string;
   read: boolean;
